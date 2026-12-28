@@ -1,0 +1,14 @@
+
+%{
+%}
+%%
+
+[6-9][0-9]{9} { printf("Valid mobile number\n"); }
+.+  { printf("Invalid mobile number\n"); }
+%%
+int yywrap(void) {}
+int main()
+{
+    printf("Enter mobile number: ");
+    yylex();
+}
